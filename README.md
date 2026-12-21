@@ -51,6 +51,6 @@ Citizen Maker grew out of the town at [ghanemja.github.io](https://ghanemja.gith
 
 ## License
 
-The code is [MIT](LICENSE). `models/human/` is baked from [MakeHuman](https://github.com/makehumancommunity/makehuman)'s
+The code is [MITNC-1.0](LICENSE). `models/human/` is baked from [MakeHuman](https://github.com/makehumancommunity/makehuman)'s
 base human (CC0 1.0); thank you to the MakeHuman team. The fonts in `fonts/` (Caveat, Patrick Hand) are under the
 SIL Open Font License. three.js is MIT.
